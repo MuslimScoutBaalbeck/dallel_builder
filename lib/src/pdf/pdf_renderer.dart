@@ -38,6 +38,7 @@ class DallelPdfRenderer {
 
     for (var i = 0; i < contentChapters.length; i++) {
       final chapter = contentChapters[i];
+
       _addChapterDivider(doc, chapter, index: i);
       await _addChapterContent(doc, chapter);
     }

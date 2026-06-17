@@ -1,4 +1,6 @@
-# المقدمة
+# المقدمة العامة
+
+![](../assets/images/introduction-cover.png)
 
 ## لماذا هذا الدليل؟
 

@@ -49,7 +49,6 @@ class DallelPdfWidgets {
               ),
               child: pw.Column(
                 mainAxisSize: pw.MainAxisSize.min,
-                crossAxisAlignment: pw.CrossAxisAlignment.center,
                 children: [
                   pw.Text(
                     title,

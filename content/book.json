@@ -1,100 +1,26 @@
 {
   "title": "دليل أمانة السر الكشفية",
   "subtitle": "منهجية موحّدة لأمناء السر في الكشاف المسلم",
-  "author": "القائد مصطفى خزعل",
-  "language": "ar",
-  "direction": "rtl",
+  "author": "الكشاف المسلم",
   "coverImage": "assets/images/cover.png",
   "chapters": [
-    {
-      "title": "دليل أمانة السر الكشفية {.cover-title}",
-      "file": "00-cover.md",
-      "slug": "00-cover"
-    },
-    {
-      "title": "المقدمة العامة",
-      "file": "00-introduction.md",
-      "slug": "00-introduction"
-    },
-    {
-      "title": "الباب الأول - مدخل إلى أمانة السر الكشفية",
-      "file": "01-madkhal-amanat-al-sirr.md",
-      "slug": "01-madkhal-amanat-al-sirr"
-    },
-    {
-      "title": "الباب الثاني — دور أمين السر ومسؤولياته",
-      "file": "02-dawr-amin-al-sirr.md",
-      "slug": "02-dawr-amin-al-sirr"
-    },
-    {
-      "title": "الباب الثالث — منهجية أمانة السر الموحّدة",
-      "file": "03-manhajiyat-waththiq.md",
-      "slug": "03-manhajiyat-waththiq"
-    },
-    {
-      "title": "الباب الرابع — إدارة الاجتماعات",
-      "file": "04-idarat-al-ijtimaat.md",
-      "slug": "04-idarat-al-ijtimaat"
-    },
-    {
-      "title": "الباب الخامس — متابعة القرارات",
-      "file": "05-mutabaat-al-qararat.md",
-      "slug": "05-mutabaat-al-qararat"
-    },
-    {
-      "title": "الباب السادس — السجلات الأساسية",
-      "file": "06-al-sijillat.md",
-      "slug": "06-al-sijillat"
-    },
-    {
-      "title": "الباب السابع — المراسلات الإدارية",
-      "file": "07-al-murasalat.md",
-      "slug": "07-al-murasalat"
-    },
-    {
-      "title": "الباب الثامن — نظام الملفات والأرشفة",
-      "file": "08-al-archafa.md",
-      "slug": "08-al-archafa"
-    },
-    {
-      "title": "الباب التاسع — الأدوات الرقمية لأمانة السر",
-      "file": "09-al-adawat-al-raqamiya.md",
-      "slug": "09-al-adawat-al-raqamiya"
-    },
-    {
-      "title": "الباب العاشر — أمانة السر في المفوضية",
-      "file": "10-amanat-al-sirr-fil-mufawadiya.md",
-      "slug": "10-amanat-al-sirr-fil-mufawadiya"
-    },
-    {
-      "title": "الباب الحادي عشر — أمانة السر في الفوج",
-      "file": "11-amanat-al-sirr-fil-fawj.md",
-      "slug": "11-amanat-al-sirr-fil-fawj"
-    },
-    {
-      "title": "الباب الثاني عشر — الحوكمة والسرية والجودة",
-      "file": "12-hawkama-sirriya-jawda.md",
-      "slug": "12-hawkama-sirriya-jawda"
-    },
-    {
-      "title": "الباب الثالث عشر — التسليم والاستلام",
-      "file": "13-taslim-istilam.md",
-      "slug": "13-taslim-istilam"
-    },
-    {
-      "title": "الباب الرابع عشر — القوالب الرسمية",
-      "file": "14-qawalib-rasmiya.md",
-      "slug": "14-qawalib-rasmiya"
-    },
-    {
-      "title": "الباب الخامس عشر — التدريب والاعتماد",
-      "file": "15-tadrib-itimad.md",
-      "slug": "15-tadrib-itimad"
-    },
-    {
-      "title": "الملاحق",
-      "file": "99-appendices.md",
-      "slug": "99-appendices"
-    }
+    {"id": "00-cover", "path": "content/00-cover.md"},
+    {"id": "00-introduction", "path": "content/00-introduction.md"},
+    {"id": "01-madkhal-amanat-al-sirr", "path": "content/01-madkhal-amanat-al-sirr.md"},
+    {"id": "02-dawr-amin-al-sirr", "path": "content/02-dawr-amin-al-sirr.md"},
+    {"id": "03-manhajiyat-waththiq", "path": "content/03-manhajiyat-waththiq.md"},
+    {"id": "04-idarat-al-ijtimaat", "path": "content/04-idarat-al-ijtimaat.md"},
+    {"id": "05-mutabaat-al-qararat", "path": "content/05-mutabaat-al-qararat.md"},
+    {"id": "06-al-sijillat", "path": "content/06-al-sijillat.md"},
+    {"id": "07-al-murasalat", "path": "content/07-al-murasalat.md"},
+    {"id": "08-al-archafa", "path": "content/08-al-archafa.md"},
+    {"id": "09-al-adawat-al-raqamiya", "path": "content/09-al-adawat-al-raqamiya.md"},
+    {"id": "10-amanat-al-sirr-fil-mufawadiya", "path": "content/10-amanat-al-sirr-fil-mufawadiya.md"},
+    {"id": "11-amanat-al-sirr-fil-fawj", "path": "content/11-amanat-al-sirr-fil-fawj.md"},
+    {"id": "12-hawkama-sirriya-jawda", "path": "content/12-hawkama-sirriya-jawda.md"},
+    {"id": "13-taslim-istilam", "path": "content/13-taslim-istilam.md"},
+    {"id": "14-qawalib-rasmiya", "path": "content/14-qawalib-rasmiya.md"},
+    {"id": "15-tadrib-itimad", "path": "content/15-tadrib-itimad.md"},
+    {"id": "99-appendices", "path": "content/99-appendices.md"}
   ]
 }

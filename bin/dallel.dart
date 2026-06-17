@@ -1,20 +1,25 @@
 import 'dart:io';
 
-import 'package:dallel_builder/src/command_runner.dart';
+import 'package:dallel_builder/dallel_builder.dart';
 
 Future<void> main(List<String> args) async {
-  await _flushThenExit(await DallelBuilderCommandRunner().run(args));
-}
-
-/// Flushes the stdout and stderr streams, then exits the program with the given
-/// status code.
-///
-/// This returns a Future that will never complete, since the program will have
-/// exited already. This is useful to prevent Future chains from proceeding
-/// after you've decided to exit.
-Future<void> _flushThenExit(int status) {
-  return Future.wait<void>([
-    stdout.close(),
-    stderr.close(),
-  ]).then<void>((_) => exit(status));
+  final root = Directory.current.path;
+  if (args.contains('pdf')) {
+    final file = await BuildPdfUseCase(projectRoot: root).call();
+    stdout.writeln('PDF generated: ${file.path}');
+    return;
+  }
+  if (args.contains('html')) {
+    final dir = await BuildHtmlUseCase(projectRoot: root).call();
+    stdout.writeln('HTML generated: ${dir.path}');
+    return;
+  }
+  if (args.contains('all')) {
+    final file = await BuildPdfUseCase(projectRoot: root).call();
+    final dir = await BuildHtmlUseCase(projectRoot: root).call();
+    stdout..writeln('PDF generated: ${file.path}')
+    ..writeln('HTML generated: ${dir.path}');
+    return;
+  }
+  stdout.writeln('Usage: dart run bin/dallel.dart [pdf|html|all]');
 }
