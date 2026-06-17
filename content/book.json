@@ -1,0 +1,100 @@
+{
+  "title": "دليل أمانة السر الكشفية",
+  "subtitle": "منهجية موحّدة لأمناء السر في الكشاف المسلم",
+  "author": "القائد مصطفى خزعل",
+  "language": "ar",
+  "direction": "rtl",
+  "coverImage": "assets/images/cover.png",
+  "chapters": [
+    {
+      "title": "دليل أمانة السر الكشفية {.cover-title}",
+      "file": "00-cover.md",
+      "slug": "00-cover"
+    },
+    {
+      "title": "المقدمة العامة",
+      "file": "00-introduction.md",
+      "slug": "00-introduction"
+    },
+    {
+      "title": "الباب الأول - مدخل إلى أمانة السر الكشفية",
+      "file": "01-madkhal-amanat-al-sirr.md",
+      "slug": "01-madkhal-amanat-al-sirr"
+    },
+    {
+      "title": "الباب الثاني — دور أمين السر ومسؤولياته",
+      "file": "02-dawr-amin-al-sirr.md",
+      "slug": "02-dawr-amin-al-sirr"
+    },
+    {
+      "title": "الباب الثالث — منهجية أمانة السر الموحّدة",
+      "file": "03-manhajiyat-waththiq.md",
+      "slug": "03-manhajiyat-waththiq"
+    },
+    {
+      "title": "الباب الرابع — إدارة الاجتماعات",
+      "file": "04-idarat-al-ijtimaat.md",
+      "slug": "04-idarat-al-ijtimaat"
+    },
+    {
+      "title": "الباب الخامس — متابعة القرارات",
+      "file": "05-mutabaat-al-qararat.md",
+      "slug": "05-mutabaat-al-qararat"
+    },
+    {
+      "title": "الباب السادس — السجلات الأساسية",
+      "file": "06-al-sijillat.md",
+      "slug": "06-al-sijillat"
+    },
+    {
+      "title": "الباب السابع — المراسلات الإدارية",
+      "file": "07-al-murasalat.md",
+      "slug": "07-al-murasalat"
+    },
+    {
+      "title": "الباب الثامن — نظام الملفات والأرشفة",
+      "file": "08-al-archafa.md",
+      "slug": "08-al-archafa"
+    },
+    {
+      "title": "الباب التاسع — الأدوات الرقمية لأمانة السر",
+      "file": "09-al-adawat-al-raqamiya.md",
+      "slug": "09-al-adawat-al-raqamiya"
+    },
+    {
+      "title": "الباب العاشر — أمانة السر في المفوضية",
+      "file": "10-amanat-al-sirr-fil-mufawadiya.md",
+      "slug": "10-amanat-al-sirr-fil-mufawadiya"
+    },
+    {
+      "title": "الباب الحادي عشر — أمانة السر في الفوج",
+      "file": "11-amanat-al-sirr-fil-fawj.md",
+      "slug": "11-amanat-al-sirr-fil-fawj"
+    },
+    {
+      "title": "الباب الثاني عشر — الحوكمة والسرية والجودة",
+      "file": "12-hawkama-sirriya-jawda.md",
+      "slug": "12-hawkama-sirriya-jawda"
+    },
+    {
+      "title": "الباب الثالث عشر — التسليم والاستلام",
+      "file": "13-taslim-istilam.md",
+      "slug": "13-taslim-istilam"
+    },
+    {
+      "title": "الباب الرابع عشر — القوالب الرسمية",
+      "file": "14-qawalib-rasmiya.md",
+      "slug": "14-qawalib-rasmiya"
+    },
+    {
+      "title": "الباب الخامس عشر — التدريب والاعتماد",
+      "file": "15-tadrib-itimad.md",
+      "slug": "15-tadrib-itimad"
+    },
+    {
+      "title": "الملاحق",
+      "file": "99-appendices.md",
+      "slug": "99-appendices"
+    }
+  ]
+}
